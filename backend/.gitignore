@@ -1,0 +1,38 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+*.env
+!.env.example
+
+# Bytecode and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Temporary files created by the application
+temp_output_*.docx
+temp_output.txt
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDE configuration folders
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Other temporary files
+*.tmp
